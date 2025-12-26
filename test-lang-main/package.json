@@ -1,0 +1,20 @@
+{
+  "name": "n8n-image-uploader",
+  "version": "1.0.0",
+  "description": "Image uploader with n8n workflow integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  },
+  "keywords": ["n8n", "image", "upload", "workflow", "express"],
+  "author": "Your Name",
+  "license": "MIT"
+}
